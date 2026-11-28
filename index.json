@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mysekai-sound-bgm-music",
+  "kind": "mysekai_sound_bgm",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T21:26:08.674306+00:00",
+  "bundleCount": 40,
+  "fileCount": 80,
+  "totalBytes": 597327812,
+  "files": [
+    {
+      "path": "music0001/music0001.wav",
+      "bundleName": "mysekai/sound/bgm/music0001",
+      "sha256": "2f7aeb45693eb7d7f25fa0cfdb26ff79470d110bb26968e6ecad7c19e650885f",
+      "size": 16000556,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0001/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0001",
+      "sha256": "2a1df5328d53d8715b14641a79d94085f275f8f451d9188ef4c990058a4a8c6f",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0002/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0002",
+      "sha256": "6229734db570da5da86c49277e805268b73921ad2c605913e3188c8d6b35af23",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0002/music0002.wav",
+      "bundleName": "mysekai/sound/bgm/music0002",
+      "sha256": "d3b3a14225a2f136fdb635dde821bc2e695e95306449a27b412bfb5e72ed259d",
+      "size": 11513388,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0003/music0003.wav",
+      "bundleName": "mysekai/sound/bgm/music0003",
+      "sha256": "e47bf4dc076fb4e84095849ee38cf6c0bc75b677525beb1fe15c81cec7a821e9",
+      "size": 10721324,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0003/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0003",
+      "sha256": "0afb0baf9b136c3b427537cd28e426f0ca5a32ce9e3c09fb294197bc552b7e21",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0004/music0004.wav",
+      "bundleName": "mysekai/sound/bgm/music0004",
+      "sha256": "6ee8474b1786c03356e0fec6e6d05a0b2c7baf29062d1e655352359361f3a883",
+      "size": 8238636,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0004/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0004",
+      "sha256": "46b607a0e946e259f059ab3dcee931c2253e2313e00631dca82ab6a0f90ad951",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0005/music0005.wav",
+      "bundleName": "mysekai/sound/bgm/music0005",
+      "sha256": "55ed586e8465495cb9cbbf4446c1d0c2157221e2614825ccb2d7213838a560cf",
+      "size": 11174956,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0005/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0005",
+      "sha256": "ac33c4ba8471da53dccc845461eb31614378a8498aac306a26d5398f12d94aa1",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0006/music0006.wav",
+      "bundleName": "mysekai/sound/bgm/music0006",
+      "sha256": "abf79eaa07d753938036e7e6eb33c853bc3c47bdeab6f35ce32ad6d918d8e0cc",
+      "size": 9595948,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0006/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0006",
+      "sha256": "13ebd03ea55f458ad2c77dfc69b25cf15a078c5bd290b033af9b1e8b0738cfef",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0007/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0007",
+      "sha256": "cb07083aaca3d6e8f4fa912de59f973c5e5827db6a75d460d53e73128ee86fe5",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0007/music0007.wav",
+      "bundleName": "mysekai/sound/bgm/music0007",
+      "sha256": "09aab9080bfa089bf01a7d3e901546141b3d2bfee16fb035c835df2e76fb7639",
+      "size": 5689388,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0008/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0008",
+      "sha256": "13c6dfd5498d1b386b5b85608da32cc1fb51d8d9150b4b30725227d526176716",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0008/music0008.wav",
+      "bundleName": "mysekai/sound/bgm/music0008",
+      "sha256": "aacf62fa41e09a3d8656d587f082c02c6196973360bcee4573a1fc2e640dc403",
+      "size": 4988972,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0009/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0009",
+      "sha256": "1843564df3607a6b7fbf76b32708187d131d685cb178459e12b1fba1fb7f8549",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0009/music0009.wav",
+      "bundleName": "mysekai/sound/bgm/music0009",
+      "sha256": "0efa23f78dfe2510744207c8e197b13f942c323fe0205b79ee3e6989fffdff0f",
+      "size": 11477548,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0010/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0010",
+      "sha256": "6edd19022a9b2960d5cd177c1eba3781973c96cdf9173565742e89543cffaaba",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0010/music0010.wav",
+      "bundleName": "mysekai/sound/bgm/music0010",
+      "sha256": "a7ce02bba4a8a1d6c49a5957980e5f64a932f7678bd44f6326ca78916535fc77",
+      "size": 16979336,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0011/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0011",
+      "sha256": "c09bd85f9b03a6572eed7de48b30fe1d7fac7f460a3634641638f579c36a9e49",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0011/music0011.wav",
+      "bundleName": "mysekai/sound/bgm/music0011",
+      "sha256": "15195b38f2638f097df31980d365082b6952b65f1cab06b722088476b2cbc709",
+      "size": 15580716,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0012/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0012",
+      "sha256": "28fe02ca0a265aa4090113cf8ec923521f8bae79135fedb6fc5b77db0e847acb",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0012/music0012.wav",
+      "bundleName": "mysekai/sound/bgm/music0012",
+      "sha256": "673741da616bf9bad375a58934acc10b040f50178996a54dbc9fa92e65fa8271",
+      "size": 16137980,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0013/music0013.wav",
+      "bundleName": "mysekai/sound/bgm/music0013",
+      "sha256": "f0d37fbee5e9383d48328e65785fe79eb0717ac8a4cbbea982e223afe875a336",
+      "size": 12126956,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0013/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0013",
+      "sha256": "566d7cc0fec2ad7f09566f28af2736f58cb7abd2d7e14980df0c5883206c9076",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0014/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0014",
+      "sha256": "a465bd239429c69bbb9ee67590a64950e3ebd6a7476f8c8dd835272702535d8f",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0014/music0014.wav",
+      "bundleName": "mysekai/sound/bgm/music0014",
+      "sha256": "9cf1385ed06519b85f51c306bfe71520a8e7d6f4b057e29de80162b2c18c737f",
+      "size": 12556844,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0015/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0015",
+      "sha256": "e41116df6c95bcbbc0a86fa795504c1782277c2aa3bd877212803b53ef8a28d5",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0015/music0015.wav",
+      "bundleName": "mysekai/sound/bgm/music0015",
+      "sha256": "52f78c900f7183bb02b2122c05180d31066679907ecaa62ec7df4a95b35d33c2",
+      "size": 10779180,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0016/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0016",
+      "sha256": "b7cd04715c4ea141518e3c6f2352e943f8ae90f25e185dd379c973ac53981e1b",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0016/music0016.wav",
+      "bundleName": "mysekai/sound/bgm/music0016",
+      "sha256": "f8efe0439828e51b754c68835eca900cff3efaaa9218ed425dc5b3a689696a2d",
+      "size": 6111276,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0017/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0017",
+      "sha256": "69ebfc8ee8fcee831645dd6b76de99874154df8e29750ba1ea2ab2101855c227",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0017/music0017.wav",
+      "bundleName": "mysekai/sound/bgm/music0017",
+      "sha256": "be095ffe3d7ca87ae8bdb432114f084bde85228b4dcf06e63e47d59714d1fc8d",
+      "size": 18753968,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0018/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0018",
+      "sha256": "9dcd0aa3c45febc4eb0c2ba3a46adf73d614dd27b466020b934d3b8af520bfa8",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0018/music0018.wav",
+      "bundleName": "mysekai/sound/bgm/music0018",
+      "sha256": "2c7621e7a236146be1231bbc8ef9ddfe39f51291d3886cfa548dfd993c569913",
+      "size": 6780284,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0019/music0019.wav",
+      "bundleName": "mysekai/sound/bgm/music0019",
+      "sha256": "78e6bbf55d46e511f52f0035611b2d13d43b2093bb37b9c172d1cb7df68bc9a6",
+      "size": 11093488,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0019/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0019",
+      "sha256": "61c7e0df00a50e5df997ce5e30131ce734e6151dbd0ccb28ad5d8284a95c6dc0",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0020/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0020",
+      "sha256": "22e7ccc9c65cc302a5182ce71a10e4693121367c4e1a37b4da2cabd5cd5d9370",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0020/music0020.wav",
+      "bundleName": "mysekai/sound/bgm/music0020",
+      "sha256": "ea9fadf6641b6db486c20828c10215b16f015092ff599976c65138e6c6fc76e0",
+      "size": 8431964,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0021/music0021.wav",
+      "bundleName": "mysekai/sound/bgm/music0021",
+      "sha256": "5d940114db31d193a89059f6b4e2e9fc0729a2b2359616f4aba54c28318af3c8",
+      "size": 10718016,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0021/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0021",
+      "sha256": "f2a2096404a21980b918c3ddce04404e66f1e2192b62563e84eb3efbbf7f477a",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0022/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0022",
+      "sha256": "9117eb6b6377907c2d7152ef65fbcbe4fc90491f66d8f2f8d38ead04e8548433",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0022/music0022.wav",
+      "bundleName": "mysekai/sound/bgm/music0022",
+      "sha256": "d76efa6e273a57ec74727209a697539f4afe5052a7a3e38074e62e2714e5ca8b",
+      "size": 18522060,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0023/music0023.wav",
+      "bundleName": "mysekai/sound/bgm/music0023",
+      "sha256": "712aa4dced8964895dd643131d65624c5c11e082fda64863d14caa4d1cd11991",
+      "size": 6727944,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0023/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0023",
+      "sha256": "caf8c954539de55db4e2690834af5cdec08fdf159aa40b3e8d8275cbce0e7eb7",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0024/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0024",
+      "sha256": "6a49de8f9f8a38672d65fd88e20ac6af3c1664e42330274f264bfded31a9db0f",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0024/music0024.wav",
+      "bundleName": "mysekai/sound/bgm/music0024",
+      "sha256": "61efebe530ae7c4e8cfc9373c51a28e95d5b1704aacc1fdbdcd889d91b919cae",
+      "size": 21775784,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0025/music0025.wav",
+      "bundleName": "mysekai/sound/bgm/music0025",
+      "sha256": "a89e36a1ee8e1cc70968fb3e9f496d56aaf093c60e1531578c1727bd3eda91dc",
+      "size": 33697324,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0025/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0025",
+      "sha256": "2ebea4c8e003fa238ba5c68dae8b10db7b3f029c0043b89bdd50dcac826981da",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0026/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0026",
+      "sha256": "fd4d763a6033d52d4d44e9f660a1c32a93c626dbcd4e52fbfd3b3693f0dcf2d0",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0026/music0026.wav",
+      "bundleName": "mysekai/sound/bgm/music0026",
+      "sha256": "32424eca005830bdb33b3e49bc87ad3bdb1ed074238e55bd0681d5161566b845",
+      "size": 13377068,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0027/music0027.wav",
+      "bundleName": "mysekai/sound/bgm/music0027",
+      "sha256": "6e6fc4ae00108fb73df048a505ffec1d9cd17e163f8a1004d884763cbfc38324",
+      "size": 11227692,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0027/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0027",
+      "sha256": "e2d00d5f004b77e9fb0591eb82dbc9da0e897cd843d4f0de5191539478994f07",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0028/music0028.wav",
+      "bundleName": "mysekai/sound/bgm/music0028",
+      "sha256": "4f6c05eb90d2ab98a7a6c29c33f7458446df2cefcaf42b2aba77dc408057f591",
+      "size": 13646892,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0028/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0028",
+      "sha256": "b0a5e3cbc96c5fcd433f9b62a2f1f3cafc677760fa2dbf9e99ec754da520ad89",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0029/music0029.wav",
+      "bundleName": "mysekai/sound/bgm/music0029",
+      "sha256": "e7e611fb299314f9ac09e347d27374de960b93a2cf14584aecde021889bd6ea4",
+      "size": 12917292,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0029/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0029",
+      "sha256": "9ffbae2389f8706c2e755a942a3149d5f020e55cd1435f1215a1b4ccbb2d5f7f",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0030/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0030",
+      "sha256": "94b4d573cb1d1d10ef97123ff4afdd65c8249ca0a8511e4a96147cc9e8c96480",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0030/music0030.wav",
+      "bundleName": "mysekai/sound/bgm/music0030",
+      "sha256": "63b06df60247e4ba34c5faea604d0bf5bf401590db4d91f855fd60507327f809",
+      "size": 12039312,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0031/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0031",
+      "sha256": "5299654f8d62f4d0f325274b643b2a0180acde10d50bee5b89529f42fecf85c9",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0031/music0031.wav",
+      "bundleName": "mysekai/sound/bgm/music0031",
+      "sha256": "261075001d41687e4028306b226410aaa2612471f3f77e9796c672ca782d1bff",
+      "size": 12886652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0032/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0032",
+      "sha256": "658efc4c24ca8f6ac24d396184bf46124f8470d3050444e2a12dd92ba1deef75",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0032/music0032.wav",
+      "bundleName": "mysekai/sound/bgm/music0032",
+      "sha256": "9361a302b0f993b42a38837f2420ea2fc3a16022b9282c04f6a49c9f560e5c6c",
+      "size": 31900692,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0033/music0033.wav",
+      "bundleName": "mysekai/sound/bgm/music0033",
+      "sha256": "e3e8b9da49dc99adfdd8bd1e62a8ed2dc09bad70d6c25877320eff904fb94eed",
+      "size": 18071028,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0033/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0033",
+      "sha256": "9d1a2a1b748c77e92bcc8a11a4e3f5238331a9da60d05729b183e8b869017af3",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0034/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0034",
+      "sha256": "2b922509f1f231a614964b446fcda46b31b61d58c073dc8820619f514dc849e5",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0034/music0034.wav",
+      "bundleName": "mysekai/sound/bgm/music0034",
+      "sha256": "b3a1b2189ae8c065be75c4de190dcedf829e023a9808ca3c0a88b56a3433df49",
+      "size": 20231048,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0035/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0035",
+      "sha256": "b12aba01c6e87d803fd38d67630ecdfbe3dfe0b05cd83126307b0d7d98254e1a",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0035/music0035.wav",
+      "bundleName": "mysekai/sound/bgm/music0035",
+      "sha256": "394ffe0911e8ca2f75a02f573b515fbfaf9eb6398fdbc4e2a6c57bbab4b60aaa",
+      "size": 11280364,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0036/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0036",
+      "sha256": "f457d5b27db7b30069d4fc74e814c1b192bc12a7efd594b92be1d78eee0a6e1a",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0036/music0036.wav",
+      "bundleName": "mysekai/sound/bgm/music0036",
+      "sha256": "5376252e329e3125156d337d8f2e5d300dcedb91b020fe8d80e18c2940f13950",
+      "size": 23037316,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0037/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0037",
+      "sha256": "199f38df3812082adcb2cec03cdb2c9064f0107de764946423c7aef6ceab694d",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0037/music0037.wav",
+      "bundleName": "mysekai/sound/bgm/music0037",
+      "sha256": "34b9cde2fe7fdcc58f5e2a24c8492d3060ec9ea71c2d329ee03b965a9f51a95d",
+      "size": 33779756,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0038/music0038.wav",
+      "bundleName": "mysekai/sound/bgm/music0038",
+      "sha256": "7b9b1554fad0f874f953838baf232897a27c98a1bd5b1e5cccdd0aee64a9bc17",
+      "size": 16789308,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0038/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0038",
+      "sha256": "61fe526d99553bba693cab75734e590374419d2f7b70eb43afb90eed8723693b",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0039/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0039",
+      "sha256": "2500c1f2e95ea20a99b7a217aec76c0672e52821f153a8e1c535a418e4863e43",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0039/music0039.wav",
+      "bundleName": "mysekai/sound/bgm/music0039",
+      "sha256": "c4558db6d9e79c6073fddb84d848c9b8be0e1d22e8d00b9e0b0e1afbd4610a40",
+      "size": 31590136,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0040/SoundBundleBuildData.json",
+      "bundleName": "mysekai/sound/bgm/music0040",
+      "sha256": "ee6a0d958d7229ec702ad183e6cbf7f093c074b6d007ce7902a0d0aa2304d293",
+      "size": 380,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "music0040/music0040.wav",
+      "bundleName": "mysekai/sound/bgm/music0040",
+      "sha256": "0a5050880a06fc15f6961f7052a99364dc49e2ff5b0a9f9c0af514c8f6746725",
+      "size": 18364220,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/mysekai/sound/bgm/music0001",
+      "bundleName": "mysekai/sound/bgm/music0001",
+      "sha256": "4c6ce35ec4f70ed079bca32784a111ed2115f5e5dbaa1d3b23b1065e4ce621dc",
+      "size": 1336950
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0002",
+      "bundleName": "mysekai/sound/bgm/music0002",
+      "sha256": "071ed2bdf77122b2b34578129091374c66b14f207d37f25fa774df27f3e3d94e",
+      "size": 963182
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0003",
+      "bundleName": "mysekai/sound/bgm/music0003",
+      "sha256": "813d83613ec93a1327f1cb75c187111aeb215365d47a33f5c12b91d0202e91c3",
+      "size": 898148
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0004",
+      "bundleName": "mysekai/sound/bgm/music0004",
+      "sha256": "fb99b0f13a51cb9c51abf1736158889e9e5cef946bafc248dce25845fd1c6b98",
+      "size": 691359
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0005",
+      "bundleName": "mysekai/sound/bgm/music0005",
+      "sha256": "c457e2e1963969529c13099cc2eb23980c52d92dde28b72ba89570d63f02f696",
+      "size": 934324
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0006",
+      "bundleName": "mysekai/sound/bgm/music0006",
+      "sha256": "b40957971a2f8b934803e66a0581c45360be043b003f3a87a963ca7a2bbfb925",
+      "size": 803964
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0007",
+      "bundleName": "mysekai/sound/bgm/music0007",
+      "sha256": "b9801cd270230875bce0345ccfa8ca305f76a8f51ce6d29d4069a7a1071f3c9d",
+      "size": 479265
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0008",
+      "bundleName": "mysekai/sound/bgm/music0008",
+      "sha256": "7e89ff04ef7b65d0a7571373eff62ab5f20642e8103650d3127a5ca3d11e6bd1",
+      "size": 415948
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0009",
+      "bundleName": "mysekai/sound/bgm/music0009",
+      "sha256": "f3953850432c9a0b4bc2ce61460503b624a9d0d584c4c7e12edb9a328620ab77",
+      "size": 961048
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0010",
+      "bundleName": "mysekai/sound/bgm/music0010",
+      "sha256": "066ac99ceb8a6c4eb435f07d555d044744e490fa7957985c72cd524f0e309c1e",
+      "size": 1419202
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0011",
+      "bundleName": "mysekai/sound/bgm/music0011",
+      "sha256": "24b35871b27485d7e002291fee4d0b50b4f231ce18358cc716462fe3d5f6f771",
+      "size": 1302649
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0012",
+      "bundleName": "mysekai/sound/bgm/music0012",
+      "sha256": "7dc3f5019cbec20e4f60e989cb5dc68b37b320fd0746b7ec9d25e15101cd3354",
+      "size": 1347735
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0013",
+      "bundleName": "mysekai/sound/bgm/music0013",
+      "sha256": "25fb68bd04fe7f2c7897e542db54a8b35ee6bdc4f052043916271b3dbccf92ad",
+      "size": 1013640
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0014",
+      "bundleName": "mysekai/sound/bgm/music0014",
+      "sha256": "2c7fe72f5cd9014d3fc54b7d47b14eaca1540b2d672fbf373925d3a425c01e78",
+      "size": 1050288
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0015",
+      "bundleName": "mysekai/sound/bgm/music0015",
+      "sha256": "bb7892982adbcd1501cf133309dd417dd2c9d81f3bff3c515347bdb06105149f",
+      "size": 903311
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0016",
+      "bundleName": "mysekai/sound/bgm/music0016",
+      "sha256": "5571f7bd105abde4c1a859db25a5f4727a6b0830a9e9df556c9f2ce71bbc9669",
+      "size": 513913
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0017",
+      "bundleName": "mysekai/sound/bgm/music0017",
+      "sha256": "002160a45278cc1c0f66db6dd317d96b577c79f972450b1223a0d048b45c69ef",
+      "size": 1567227
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0018",
+      "bundleName": "mysekai/sound/bgm/music0018",
+      "sha256": "9802b4781f72aa66c75f0428d625d7e0ac7be4110f6b18825222078008b386ea",
+      "size": 568094
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0019",
+      "bundleName": "mysekai/sound/bgm/music0019",
+      "sha256": "4036acba530cb59ebd58acc3a9e90523993785b907058ff51353c3e0b1ca36ac",
+      "size": 928875
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0020",
+      "bundleName": "mysekai/sound/bgm/music0020",
+      "sha256": "4f9cbd3d4144259df459f4471fb60d681482521c741a8ce35b78cfd72991d169",
+      "size": 707607
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0021",
+      "bundleName": "mysekai/sound/bgm/music0021",
+      "sha256": "d681383261aa03ceab2940696003df90c042ec9ce75ac87510e3d6ef23e234f0",
+      "size": 898076
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0022",
+      "bundleName": "mysekai/sound/bgm/music0022",
+      "sha256": "c4d9402a8b4368c6c24b8a8e7ab935935ada9e5f44ceaa293669837de7f935d7",
+      "size": 1547767
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0023",
+      "bundleName": "mysekai/sound/bgm/music0023",
+      "sha256": "ff666af36c309c61c83ac5635abaafaad1362d0a71c8ac6300a5186f02cb91b5",
+      "size": 565683
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0024",
+      "bundleName": "mysekai/sound/bgm/music0024",
+      "sha256": "5375f7d7aa138d794ec8ac6502a9cc0a7ebafd4b93a787ee488e59d12b1d7cbb",
+      "size": 1818095
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0025",
+      "bundleName": "mysekai/sound/bgm/music0025",
+      "sha256": "596f1cd548a8b3faebbeec7ef1a7eb5b5e3e0d2432345633f78e37a9632c20d0",
+      "size": 2811048
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0026",
+      "bundleName": "mysekai/sound/bgm/music0026",
+      "sha256": "f46941014845a60c162cd1a1a268b41712d7f2b55b869597361e207dd9985ba5",
+      "size": 1119393
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0027",
+      "bundleName": "mysekai/sound/bgm/music0027",
+      "sha256": "d30ff4686091f17feb3dfad1f2ca3663d24d7956ddaaf5dbf6fe0a98460a75e3",
+      "size": 940306
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0028",
+      "bundleName": "mysekai/sound/bgm/music0028",
+      "sha256": "5c7ce8949f29e8ab9f12a833d14431bac731ccbd8cf358615318dd07eef7924c",
+      "size": 1141449
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0029",
+      "bundleName": "mysekai/sound/bgm/music0029",
+      "sha256": "abd1dce4616de70bfb4e14526c60c1ceeb2dde91bb2301cc006ba36314070ce1",
+      "size": 1077880
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0030",
+      "bundleName": "mysekai/sound/bgm/music0030",
+      "sha256": "5cf49ddd649082a7a29e15ea6aaf9e6d8ec8c9dbc34af74f01c056056c11905f",
+      "size": 1000988
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0031",
+      "bundleName": "mysekai/sound/bgm/music0031",
+      "sha256": "87f9424f674a3df2b6432eafb2fcf199029d3325a385f4363a4f3a436838d587",
+      "size": 1078327
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0032",
+      "bundleName": "mysekai/sound/bgm/music0032",
+      "sha256": "8da746e68565cb24a88ccffd5a3378eaa22063fb8f8efdedb48707af4cd31b40",
+      "size": 2661452
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0033",
+      "bundleName": "mysekai/sound/bgm/music0033",
+      "sha256": "ce4f823b49df52cd6ec7f1b95b855c778e00b079572b7b4b3c6e09c06769608f",
+      "size": 1509308
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0034",
+      "bundleName": "mysekai/sound/bgm/music0034",
+      "sha256": "0e57eddcfbb3b8ca79af25eac7910b5d3c3adfdf7e031fc9fc7bf0f8fb5ec518",
+      "size": 1689033
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0035",
+      "bundleName": "mysekai/sound/bgm/music0035",
+      "sha256": "97d569a5e16a4c563a8334bca6379e1e8c083a4072553ce8f3c1fa7035a39e15",
+      "size": 944565
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0036",
+      "bundleName": "mysekai/sound/bgm/music0036",
+      "sha256": "2aa5762ee21e525ebfbc6a23f2e1e228c4caf44833ebdd6baf19c3824ba4dd7a",
+      "size": 1888357
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0037",
+      "bundleName": "mysekai/sound/bgm/music0037",
+      "sha256": "0cf3b191b0432a24f5d37184c4f524cfb0c15c6ac0fa176876827bac2ab2cda4",
+      "size": 2815541
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0038",
+      "bundleName": "mysekai/sound/bgm/music0038",
+      "sha256": "dd353f061a69a19f4ad2d608909a0c1c01ae7cfcad16b6bb4e05ccba5b3b9505",
+      "size": 1403405
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0039",
+      "bundleName": "mysekai/sound/bgm/music0039",
+      "sha256": "b4e0c109c950955a2e0f74f80c01e51845bf1bf530e59b57ab5683be7fd84747",
+      "size": 2617709
+    },
+    {
+      "path": "bundles/mysekai/sound/bgm/music0040",
+      "bundleName": "mysekai/sound/bgm/music0040",
+      "sha256": "759cd7138b783d970eb49732321decd1a2f58f342fcbd56a8bc6554c675f41c6",
+      "size": 1534457
+    }
+  ],
+  "bundleBytes": 49869568
+}
